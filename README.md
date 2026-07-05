@@ -301,6 +301,50 @@ Good next steps once you are comfortable with this project:
 
 ---
 
+## Quick Setup Guide
+
+Follow these quick steps to get the project running using the provided `Makefile` (Docker-based).
+
+Prerequisites:
+
+- Install Docker and Docker Compose for your platform.
+- Install make using chocolatey
+
+```bash
+choco install make
+```
+Create `.env` file then add these variables
+
+```bash
+DB_USER=
+DB_PASS=
+DB_NAME=
+```
+
+Start the app (Docker):
+
+```bash
+make up
+```
+
+Stop the app:
+
+```bash
+make down
+```
+
+View container logs:
+
+```bash
+make logs
+```
+
+Remove containers, images and volumes (clean):
+
+```bash
+make clean
+```
+
 ## License
 
 MIT - free to use, modify, and share.
